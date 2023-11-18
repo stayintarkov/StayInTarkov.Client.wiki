@@ -15,8 +15,8 @@ The project's aim is simple, create a Cooperation PvE experience that retains pr
 - [Unofficial SIT Discord](https://discord.gg/VengzHxNmZ) - I (Paulov) have nothing to do with this Discord. This is run by Slejm and others
 
 ## Wiki's in other languages
-- [中文WIKI](https://github.com/paulov-t/SIT.Core/wiki/介绍(Intro)-Home)
-- [Deutsch Home](https://github.com/paulov-t/SIT.Core/wiki/Home-Deutsch)
-- [Portuguese Home](https://github.com/paulov-t/SIT.Core/wiki/Home-Portuguese)
-- [Japanese Home](https://github.com/paulov-t/SIT.Core/wiki/Home-Japanese)
-- [French Home](https://github.com/paulov-t/SIT.Core/wiki/Home-French)
+- [中文WIKI](https://github.com/stayintarkov/StayInTarkov.Client/wiki/介绍(Intro)-Home)
+- [Deutsch Home](https://github.com/stayintarkov/StayInTarkov.Client/wiki/Home-Deutsch)
+- [Portuguese Home](https://github.com/stayintarkov/StayInTarkov.Client/wiki/Home-Portuguese)
+- [Japanese Home](https://github.com/stayintarkov/StayInTarkov.Client/wiki/Home-Japanese)
+- [French Home](https://github.com/stayintarkov/StayInTarkov.Client/wiki/Home-French)
