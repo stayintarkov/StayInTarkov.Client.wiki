@@ -12,7 +12,7 @@ The Stay in Tarkov project was born due to Battlestate Games' (BSG) reluctance t
 The project's aim is simple, create a Cooperation PvE experience that retains progression. If BSG decide to create the ability to do this on live, this project will be shut down immediately.
 
 ## Discord
-- [Unofficial SIT Discord](https://discord.gg/VengzHxNmZ) - I (Paulov) have nothing to do with this Discord. This is run by Slejm and others
+- [SIT Discord](https://discord.gg/f4CN4n3nP2)
 
 ## Wiki's in other languages
 - [中文WIKI](https://github.com/stayintarkov/StayInTarkov.Client/wiki/介绍(Intro)-Home)
